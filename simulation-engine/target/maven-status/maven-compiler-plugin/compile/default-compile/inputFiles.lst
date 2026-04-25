@@ -1,0 +1,4 @@
+/workspace/simulation-engine/src/main/java/com/flashsale/simulation/SimulationApplication.java
+/workspace/simulation-engine/src/main/java/com/flashsale/simulation/config/SimulationConfig.java
+/workspace/simulation-engine/src/main/java/com/flashsale/simulation/config/SimulationProperties.java
+/workspace/simulation-engine/src/main/java/com/flashsale/simulation/service/TrafficSimulator.java

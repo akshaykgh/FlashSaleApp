@@ -1,0 +1,9 @@
+/workspace/payment-service/src/main/java/com/flashsale/payment/PaymentApplication.java
+/workspace/payment-service/src/main/java/com/flashsale/payment/config/KafkaConsumerConfig.java
+/workspace/payment-service/src/main/java/com/flashsale/payment/model/PaymentRecord.java
+/workspace/payment-service/src/main/java/com/flashsale/payment/model/PendingPaymentOrder.java
+/workspace/payment-service/src/main/java/com/flashsale/payment/model/ProcessedEvent.java
+/workspace/payment-service/src/main/java/com/flashsale/payment/repo/PaymentRecordRepository.java
+/workspace/payment-service/src/main/java/com/flashsale/payment/repo/PendingPaymentOrderRepository.java
+/workspace/payment-service/src/main/java/com/flashsale/payment/repo/ProcessedEventRepository.java
+/workspace/payment-service/src/main/java/com/flashsale/payment/service/PaymentEventHandler.java

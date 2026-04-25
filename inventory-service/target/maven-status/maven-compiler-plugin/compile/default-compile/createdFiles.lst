@@ -1,0 +1,10 @@
+com/flashsale/inventory/InventoryApplication.class
+com/flashsale/inventory/repo/PendingOrderRepository.class
+com/flashsale/inventory/repo/ProductInventoryRepository.class
+com/flashsale/inventory/model/ProductInventory.class
+com/flashsale/inventory/service/InventoryEventHandler$ProductInventoryProjection.class
+com/flashsale/inventory/model/ProcessedEvent.class
+com/flashsale/inventory/config/KafkaConsumerConfig.class
+com/flashsale/inventory/model/PendingOrder.class
+com/flashsale/inventory/repo/ProcessedEventRepository.class
+com/flashsale/inventory/service/InventoryEventHandler.class

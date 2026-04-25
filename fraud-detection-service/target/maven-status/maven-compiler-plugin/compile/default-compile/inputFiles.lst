@@ -1,0 +1,7 @@
+/workspace/fraud-detection-service/src/main/java/com/flashsale/fraud/FraudDetectionApplication.java
+/workspace/fraud-detection-service/src/main/java/com/flashsale/fraud/config/KafkaConsumerConfig.java
+/workspace/fraud-detection-service/src/main/java/com/flashsale/fraud/model/ProcessedEvent.java
+/workspace/fraud-detection-service/src/main/java/com/flashsale/fraud/model/TrafficProfile.java
+/workspace/fraud-detection-service/src/main/java/com/flashsale/fraud/repo/ProcessedEventRepository.java
+/workspace/fraud-detection-service/src/main/java/com/flashsale/fraud/repo/TrafficProfileRepository.java
+/workspace/fraud-detection-service/src/main/java/com/flashsale/fraud/service/FraudScoringService.java

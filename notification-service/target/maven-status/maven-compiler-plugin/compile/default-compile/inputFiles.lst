@@ -1,0 +1,5 @@
+/workspace/notification-service/src/main/java/com/flashsale/notification/NotificationApplication.java
+/workspace/notification-service/src/main/java/com/flashsale/notification/config/KafkaConsumerConfig.java
+/workspace/notification-service/src/main/java/com/flashsale/notification/model/NotificationRecord.java
+/workspace/notification-service/src/main/java/com/flashsale/notification/repo/NotificationRecordRepository.java
+/workspace/notification-service/src/main/java/com/flashsale/notification/service/NotificationEventHandler.java

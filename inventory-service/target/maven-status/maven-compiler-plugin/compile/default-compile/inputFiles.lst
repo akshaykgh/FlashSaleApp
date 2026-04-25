@@ -1,0 +1,9 @@
+/workspace/inventory-service/src/main/java/com/flashsale/inventory/InventoryApplication.java
+/workspace/inventory-service/src/main/java/com/flashsale/inventory/config/KafkaConsumerConfig.java
+/workspace/inventory-service/src/main/java/com/flashsale/inventory/model/PendingOrder.java
+/workspace/inventory-service/src/main/java/com/flashsale/inventory/model/ProcessedEvent.java
+/workspace/inventory-service/src/main/java/com/flashsale/inventory/model/ProductInventory.java
+/workspace/inventory-service/src/main/java/com/flashsale/inventory/repo/PendingOrderRepository.java
+/workspace/inventory-service/src/main/java/com/flashsale/inventory/repo/ProcessedEventRepository.java
+/workspace/inventory-service/src/main/java/com/flashsale/inventory/repo/ProductInventoryRepository.java
+/workspace/inventory-service/src/main/java/com/flashsale/inventory/service/InventoryEventHandler.java

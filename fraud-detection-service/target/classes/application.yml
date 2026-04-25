@@ -1,0 +1,34 @@
+server:
+  port: 8085
+spring:
+  application:
+    name: fraud-detection-service
+  datasource:
+    url: jdbc:h2:mem:frauddb;DB_CLOSE_DELAY=-1
+  jpa:
+    hibernate:
+      ddl-auto: update
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    consumer:
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      properties:
+        max.poll.records: 500
+        spring.json.trusted.packages: "*"
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+      properties:
+        enable.idempotence: true
+        acks: all
+        linger.ms: 5
+        compression.type: lz4
+fraud:
+  delay-threshold: ${FRAUD_DELAY_THRESHOLD:0.55}
+  reject-threshold: ${FRAUD_REJECT_THRESHOLD:0.82}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus

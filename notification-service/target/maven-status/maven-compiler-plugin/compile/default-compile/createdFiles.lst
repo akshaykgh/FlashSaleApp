@@ -1,0 +1,5 @@
+com/flashsale/notification/config/KafkaConsumerConfig.class
+com/flashsale/notification/NotificationApplication.class
+com/flashsale/notification/service/NotificationEventHandler.class
+com/flashsale/notification/model/NotificationRecord.class
+com/flashsale/notification/repo/NotificationRecordRepository.class

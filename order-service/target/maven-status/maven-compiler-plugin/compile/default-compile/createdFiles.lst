@@ -1,0 +1,8 @@
+com/flashsale/order/model/ProcessedEvent.class
+com/flashsale/order/OrderApplication.class
+com/flashsale/order/model/SaleOrder.class
+com/flashsale/order/repo/OrderRepository.class
+com/flashsale/order/config/KafkaConsumerConfig.class
+com/flashsale/order/service/OrderEventHandler.class
+com/flashsale/order/repo/ProcessedEventRepository.class
+com/flashsale/order/model/OrderState.class

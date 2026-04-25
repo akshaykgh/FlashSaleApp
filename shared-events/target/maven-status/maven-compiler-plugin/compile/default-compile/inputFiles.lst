@@ -1,0 +1,14 @@
+/workspace/shared-events/src/main/java/com/flashsale/events/EventEnvelope.java
+/workspace/shared-events/src/main/java/com/flashsale/events/EventJson.java
+/workspace/shared-events/src/main/java/com/flashsale/events/FraudScoreCalculated.java
+/workspace/shared-events/src/main/java/com/flashsale/events/InventoryFailed.java
+/workspace/shared-events/src/main/java/com/flashsale/events/InventoryReserved.java
+/workspace/shared-events/src/main/java/com/flashsale/events/OrderCancelled.java
+/workspace/shared-events/src/main/java/com/flashsale/events/OrderCompleted.java
+/workspace/shared-events/src/main/java/com/flashsale/events/OrderRequested.java
+/workspace/shared-events/src/main/java/com/flashsale/events/PaymentFailed.java
+/workspace/shared-events/src/main/java/com/flashsale/events/PaymentProcessed.java
+/workspace/shared-events/src/main/java/com/flashsale/events/Topics.java
+/workspace/shared-events/src/main/java/com/flashsale/events/enums/FraudDecision.java
+/workspace/shared-events/src/main/java/com/flashsale/events/enums/InventoryFailureReason.java
+/workspace/shared-events/src/main/java/com/flashsale/events/enums/PaymentStatus.java

@@ -1,0 +1,7 @@
+com/flashsale/fraud/model/TrafficProfile.class
+com/flashsale/fraud/model/ProcessedEvent.class
+com/flashsale/fraud/service/FraudScoringService.class
+com/flashsale/fraud/FraudDetectionApplication.class
+com/flashsale/fraud/config/KafkaConsumerConfig.class
+com/flashsale/fraud/repo/TrafficProfileRepository.class
+com/flashsale/fraud/repo/ProcessedEventRepository.class

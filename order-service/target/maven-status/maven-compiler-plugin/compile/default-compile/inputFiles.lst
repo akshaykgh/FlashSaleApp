@@ -1,0 +1,8 @@
+/workspace/order-service/src/main/java/com/flashsale/order/OrderApplication.java
+/workspace/order-service/src/main/java/com/flashsale/order/config/KafkaConsumerConfig.java
+/workspace/order-service/src/main/java/com/flashsale/order/model/OrderState.java
+/workspace/order-service/src/main/java/com/flashsale/order/model/ProcessedEvent.java
+/workspace/order-service/src/main/java/com/flashsale/order/model/SaleOrder.java
+/workspace/order-service/src/main/java/com/flashsale/order/repo/OrderRepository.java
+/workspace/order-service/src/main/java/com/flashsale/order/repo/ProcessedEventRepository.java
+/workspace/order-service/src/main/java/com/flashsale/order/service/OrderEventHandler.java

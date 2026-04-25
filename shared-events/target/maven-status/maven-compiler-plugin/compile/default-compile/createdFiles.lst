@@ -1,0 +1,15 @@
+com/flashsale/events/OrderCompleted.class
+com/flashsale/events/InventoryFailed.class
+com/flashsale/events/FraudScoreCalculated.class
+com/flashsale/events/PaymentProcessed.class
+com/flashsale/events/PaymentFailed.class
+com/flashsale/events/OrderRequested.class
+com/flashsale/events/OrderCancelled.class
+com/flashsale/events/EventEnvelope.class
+com/flashsale/events/Topics.class
+com/flashsale/events/EventJson.class
+com/flashsale/events/InventoryReserved.class
+com/flashsale/events/enums/InventoryFailureReason.class
+com/flashsale/events/EventJson$1.class
+com/flashsale/events/enums/FraudDecision.class
+com/flashsale/events/enums/PaymentStatus.class
