@@ -1,0 +1,6 @@
+**/target/
+**/node_modules/
+**/.npm-cache/
+**/.angular/
+analytics-ui/dist/
+.DS_Store

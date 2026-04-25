@@ -1,4 +1,9 @@
 /workspace/api-gateway/src/main/java/com/flashsale/gateway/ApiGatewayApplication.java
+/workspace/api-gateway/src/main/java/com/flashsale/gateway/analytics/AnalyticsProjection.java
+/workspace/api-gateway/src/main/java/com/flashsale/gateway/analytics/AnalyticsSnapshot.java
+/workspace/api-gateway/src/main/java/com/flashsale/gateway/analytics/EventSample.java
+/workspace/api-gateway/src/main/java/com/flashsale/gateway/analytics/FraudDecisionSample.java
+/workspace/api-gateway/src/main/java/com/flashsale/gateway/api/AnalyticsController.java
 /workspace/api-gateway/src/main/java/com/flashsale/gateway/api/OrderAcceptedDto.java
 /workspace/api-gateway/src/main/java/com/flashsale/gateway/api/OrderController.java
 /workspace/api-gateway/src/main/java/com/flashsale/gateway/api/OrderRequestDto.java

@@ -1,0 +1,148 @@
+@if (snapshot$ | async; as snapshot) {
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Kafka Event Projection</p>
+        <h1>Flash Sale Analytics</h1>
+      </div>
+      <div class="status">
+        <span class="pulse"></span>
+        <span>Updated {{ snapshot.generatedAt | date:'mediumTime' }}</span>
+      </div>
+    </header>
+
+    <section class="metrics">
+      <article class="metric">
+        <span>Total Events</span>
+        <strong>{{ snapshot.totalEvents | number }}</strong>
+      </article>
+      <article class="metric">
+        <span>Orders Requested</span>
+        <strong>{{ snapshot.orderRequested | number }}</strong>
+      </article>
+      <article class="metric">
+        <span>Success Rate</span>
+        <strong>{{ snapshot.successRate | number:'1.1-1' }}%</strong>
+      </article>
+      <article class="metric">
+        <span>Avg Fraud Score</span>
+        <strong>{{ snapshot.averageFraudScore | number:'1.3-3' }}</strong>
+      </article>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="panel decision-panel">
+        <div class="panel-heading">
+          <h2>Fraud Decisions</h2>
+          <span>{{ snapshot.fraudDecisions.length }} recent samples</span>
+        </div>
+        <div class="decision-bars">
+          @for (row of decisionRows(snapshot); track row.label) {
+            <div class="decision-row">
+              <div class="decision-meta">
+                <span>{{ row.label }}</span>
+                <strong>{{ row.value | number }}</strong>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" [ngClass]="row.className" [style.width]="row.width"></div>
+              </div>
+            </div>
+          }
+        </div>
+      </article>
+
+      <article class="panel outcome-panel">
+        <div class="panel-heading">
+          <h2>Order Outcomes</h2>
+          <span>{{ snapshot.cancellationRate | number:'1.1-1' }}% cancelled</span>
+        </div>
+        <div class="outcomes">
+          <div>
+            <span class="count completed">{{ snapshot.orderCompleted | number }}</span>
+            <span>Completed</span>
+          </div>
+          <div>
+            <span class="count cancelled">{{ snapshot.orderCancelled | number }}</span>
+            <span>Cancelled</span>
+          </div>
+          <div>
+            <span class="count reserved">{{ snapshot.inventoryReserved | number }}</span>
+            <span>Reserved</span>
+          </div>
+          <div>
+            <span class="count failed">{{ snapshot.inventoryFailed + snapshot.paymentFailed | number }}</span>
+            <span>Failures</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel events-panel">
+        <div class="panel-heading">
+          <h2>Event Counts</h2>
+          <span>By Kafka fact type</span>
+        </div>
+        <div class="event-counts">
+          @for (entry of snapshot.eventCounts | keyvalue; track entry.key) {
+            <div class="event-count-row">
+              <div class="event-count-meta">
+                <span>{{ entry.key }}</span>
+                <strong>{{ entry.value | number }}</strong>
+              </div>
+              <div class="mini-track">
+                <div class="mini-fill" [style.width]="eventCountWidth(entry.value, snapshot)"></div>
+              </div>
+            </div>
+          }
+        </div>
+      </article>
+
+      <article class="panel fraud-panel">
+        <div class="panel-heading">
+          <h2>Recent Fraud Scores</h2>
+          <span>ML decisions affecting flow</span>
+        </div>
+        <div class="fraud-list">
+          @for (item of snapshot.fraudDecisions; track item.orderId + item.observedAt) {
+            <div class="fraud-item">
+              <span class="risk-dot" [ngClass]="fraudScoreClass(item)"></span>
+              <div>
+                <strong>{{ item.decision }}</strong>
+                <span>{{ item.userId }} · {{ item.score | number:'1.3-3' }}</span>
+              </div>
+              <time>{{ item.observedAt | date:'mediumTime' }}</time>
+            </div>
+          }
+        </div>
+      </article>
+    </section>
+
+    <section class="panel flow-panel">
+      <div class="panel-heading">
+        <h2>Live Event Flow</h2>
+        <span>Most recent Kafka events observed by the gateway projection</span>
+      </div>
+      <div class="flow-table">
+        <div class="flow-head">
+          <span>Time</span>
+          <span>Event</span>
+          <span>User</span>
+          <span>Order</span>
+          <span>Details</span>
+        </div>
+        @for (event of snapshot.recentEvents; track event.orderId + event.eventType + event.observedAt) {
+          <div class="flow-row">
+            <span>{{ event.observedAt | date:'mediumTime' }}</span>
+            <span class="event-pill" [ngClass]="eventTypeClass(event)">{{ event.eventType }}</span>
+            <span>{{ event.userId }}</span>
+            <span class="mono">{{ event.orderId }}</span>
+            <span>{{ event.summary }}</span>
+          </div>
+        }
+      </div>
+    </section>
+  </main>
+} @else {
+  <main class="loading">
+    <span class="loader"></span>
+  </main>
+}

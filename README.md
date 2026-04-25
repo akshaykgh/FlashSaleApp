@@ -36,6 +36,7 @@ flowchart LR
 | `payment-service` | Stores order amount, charges only after inventory reservation | H2 `paymentdb` |
 | `notification-service` | Logs user notifications for completed/cancelled orders | H2 `notificationdb` |
 | `simulation-engine` | Generates realistic traffic and duplicate events | none |
+| `analytics-ui` | Angular dashboard for event flow, fraud decisions, and outcome metrics | none |
 
 ## Kafka Topic Design
 
@@ -129,6 +130,14 @@ Watch the event flow:
 docker compose logs -f fraud-detection-service order-service inventory-service payment-service notification-service
 ```
 
+Open the Angular dashboard:
+
+```text
+http://localhost:4200
+```
+
+The dashboard polls `GET /analytics/snapshot` on the API Gateway. The gateway builds that read model by consuming Kafka events with its own analytics consumer group, so the UI does not call backend services directly.
+
 Useful log markers:
 
 | Marker | Meaning |
@@ -149,6 +158,7 @@ inventory-service/             Atomic stock reservation
 payment-service/               Payment simulation and idempotent charge records
 notification-service/          Terminal event notifications
 simulation-engine/             50k-user, 10k-RPS configurable traffic generator
+analytics-ui/                  Angular analytics dashboard
 docs/event-schemas.md          JSON schema examples
 ```
 
